@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-02T14:49:00-03:00",
+  "timezone": "America/Sao_Paulo",
+  "dayDate": "Quarta-feira · 2 de dezembro de 2026",
+  "dayShape": "NORMAL",
+  "headline": "Prova final logo cedo e encerrada antes das dez, Rodrigo — o resto da quarta é todo seu.",
+  "events": [
+    {
+      "title": "Prova Final – Contabilidade Financeira",
+      "start": "2026-12-02T07:00:00-03:00",
+      "end": "2026-12-02T09:50:00-03:00",
+      "weight": "full"
+    }
+  ],
+  "acts": [
+    {
+      "time": "7 – 9:50 AM",
+      "text": "Quase três horas de concentração seguida, o único compromisso fixo do dia."
+    },
+    {
+      "time": "9:50 AM – 6 PM",
+      "text": "Tarde inteira sem agenda, boa para descansar da prova ou adiantar a próxima."
+    },
+    {
+      "time": "6 – 11 PM",
+      "text": "Noite também livre, sem nada marcado e sem pendência esperando resposta."
+    }
+  ],
+  "needsAttention": [],
+  "resolved": []
+}

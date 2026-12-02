@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-18T09:35:00-03:00",
+  "timezone": "America/Sao_Paulo",
+  "dayDate": "Quarta-feira · 18 de novembro de 2026",
+  "dayShape": "HEAVY",
+  "headline": "Duas aulas seguidas até quase uma, Rodrigo, um respiro de duas horas e mais uma aula fechando a tarde.",
+  "events": [
+    {
+      "title": "Direito Empresarial",
+      "start": "2026-11-18T09:00:00-03:00",
+      "end": "2026-11-18T10:50:00-03:00",
+      "weight": "full"
+    },
+    {
+      "title": "Contabilidade Financeira",
+      "start": "2026-11-18T11:00:00-03:00",
+      "end": "2026-11-18T12:50:00-03:00",
+      "weight": "full"
+    },
+    {
+      "title": "Estudos Organizacionais",
+      "start": "2026-11-18T15:00:00-03:00",
+      "end": "2026-11-18T16:50:00-03:00",
+      "weight": "full"
+    }
+  ],
+  "acts": [
+    {
+      "time": "9 AM – 12:50 PM",
+      "text": "Manhã corrida, com dois blocos colados e só dez minutos de troca entre eles."
+    },
+    {
+      "time": "12:50 – 3 PM",
+      "text": "Janela de duas horas para almoçar e dar uma olhada no calendário de provas."
+    },
+    {
+      "time": "3 – 4:50 PM",
+      "text": "Último bloco da tarde, e depois disso a noite fica livre."
+    }
+  ],
+  "needsAttention": [
+    {
+      "title": "Conferir o calendário de provas finais",
+      "text": "A agenda das finais saiu ontem no portal do aluno e as provas começam na segunda, dia 23.",
+      "linkText": "no e-mail da coordenação"
+    }
+  ],
+  "resolved": []
+}
